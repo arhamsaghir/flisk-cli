@@ -292,6 +292,9 @@ The frontend provider owns root `index.html` and starter source. After Flisk gen
 | `flisk status` | 📊 Show resource status | `flisk status` |
 | `flisk logs` | 📜 Print a bounded snapshot of recent logs; filter content with `--grep <text>` and optional per-service `--context <n>` (`--json`) | `flisk logs --grep error --context 2` |
 
+Use `flisk ui` for interactive logs. In scripts, repeat `flisk logs --json` and pass
+the previous response's `data.nextCursor` to `--after` to read new lines.
+
 `--grep` matches plain text on redacted log content: regular expression meta-characters have no
 special meaning. Patterns without uppercase letters ignore case. `--context` defaults to zero and
 keeps neighboring lines from the same service; overlapping windows emit each line once. Service,
