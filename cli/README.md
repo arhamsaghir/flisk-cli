@@ -295,6 +295,8 @@ The frontend provider owns root `index.html` and starter source. After Flisk gen
 Use `flisk ui` for interactive logs. In scripts, repeat `flisk logs --json` and pass
 the previous response's `data.nextCursor` to `--after` to read new lines.
 
+A native dry run names the stack and counts its services when the plan starts a single stack.
+
 `--grep` matches plain text on redacted log content: regular expression meta-characters have no
 special meaning. Patterns without uppercase letters ignore case. `--context` defaults to zero and
 keeps neighboring lines from the same service; overlapping windows emit each line once. Service,
